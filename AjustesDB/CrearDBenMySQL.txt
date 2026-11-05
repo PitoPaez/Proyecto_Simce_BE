@@ -1,0 +1,6 @@
+Lanzar query en mysql para montar base de datos configurada para la api
+
+CREATE DATABASE simce_db;
+CREATE USER 'simce_user'@'localhost' IDENTIFIED BY 'OH_simce123';
+GRANT ALL PRIVILEGES ON simce_db.* TO 'simce_user'@'localhost';
+FLUSH PRIVILEGES;
