@@ -20,23 +20,23 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class Ejercicio {
 
-    @Id
-    private String id;      // ejemplo: "vp-alicia"
+@Id
+private String id; // ejemplo: "vp-alicia"
 
-    @NotBlank 
-    private String eje;     // ejemplo: "numeros"
+@NotBlank
+private String eje; // ejemplo: "numeros"
 
-    @NotBlank
-    private String tema;    // ejemplo: "valor-posicional"
+@NotBlank
+private String tema; // ejemplo: "valor-posicional"
 
-    @NotBlank
-    private String tipo;    // ejemplo: "alternativas"
+@NotBlank
+private String tipo; // ejemplo: "alternativas"
 
-    @NotNull 
-    private Integer orden;  // para devolverlos en el mismo orden en que llegaron
+@NotNull
+private Integer orden; // para devolverlos en el mismo orden en que llegaron
 
-    // La pregunta completa, tal como la usa React, guardada como JSON.
-    @JdbcTypeCode(SqlTypes.JSON)
-    @Column(columnDefinition = "longtext", nullable = false)
-    private Map<String, Object> contenido;
+// La pregunta completa, tal como la usa React, guardada como JSON.
+@JdbcTypeCode(SqlTypes.JSON)
+@Column(columnDefinition = "json", nullable = false)
+private Map<String, Object> contenido;
 }
